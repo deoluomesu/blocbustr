@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Main Page</title>
+  <link href="https://fonts.cdnfonts.com/css/quiska" rel="stylesheet">               
+  <link rel="stylesheet" href="../othercsspages/mainPage.css">
+</head>
+<body>
+  <!-- ===== Navbar ===== -->
+  <header>
+    <nav>
+      <!-- Left -->
+      <div class="left-side">
+        <h1 class="logo">Blocbustr</h1>
+      </div>
+      
+      <!-- Hamburger Menu Button -->
+      <button class="hamburger" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Navigation Container (for mobile overlay) -->
+      <div class="nav-container">
+        <!-- Center Navigation -->
+        <div class="nav-center">
+          <div class="nav-links">
+            <a href="#" class="active">Home</a>
+            <a href="#">Movies</a>
+            <a href="#">Series</a>
+            <a href="#">My List</a>
+          </div>
+        </div>
+
+        <!-- Right -->
+        <div class="right-side">
+          <span class="username"></span>
+          <img alt="Profile" class="profile-pic">
+          <button class="btn">Logout</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== Hero Section ===== -->
+  <section class="hero">
+    <!-- Background overlay -->
+    <div class="overlay"></div>
+
+    <!-- Content -->
+    <div class="hero-content">
+      <!-- Left: Poster -->
+      <div class="poster">
+        <img id="hero-poster" alt="Movie Poster">
+      </div>
+
+      <!-- Right: Info -->
+      <div class="info">
+        <h1 id="movie-title" class="movie-title"></h1>
+        <p>
+          A short description of the movie goes here. You can fetch this from TMDB’s API.
+        </p>
+        <div class="buttons">
+          <button class="play">▶ Watch</button>
+          <button class="list">+ My List</button>
+          <button class="download">⬇ Download</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- ===== Movie Rows (Categories) ===== -->
+<main>
+  <!-- Popular Movies -->
+  <section class="movie-row">
+    <div class="category"><h2>Popular on Blocbustr</h2></div>
+    <div class="carousel">
+      <button class="prev">‹</button>
+      <div class="carousel-track" id="popular-movies"></div>
+      <button class="next">›</button>
+    </div>
+  </section>
+
+  <!-- Top Rated -->
+  <section class="movie-row">
+    <div class="category"><h2>Top Rated</h2></div>
+    <div class="carousel">
+      <button class="prev">‹</button>
+      <div class="carousel-track" id="top-rated"></div>
+      <button class="next">›</button>
+    </div>
+  </section>
+
+  <!-- Upcoming -->
+  <section class="movie-row">
+    <div class="category"><h2>Upcoming</h2></div>
+    <div class="carousel">
+      <button class="prev">‹</button>
+      <div class="carousel-track" id="upcoming"></div>
+      <button class="next">›</button>
+    </div>
+  </section>
+</main>
+
+
+  <!-- ===== Footer ===== -->
+  <!-- Movie Modal -->
+  <div class="movie-modal" id="movie-modal">
+    <div class="modal-content">
+      <button class="modal-close">&times;</button>
+      <div class="modal-body">
+        <div class="modal-poster">
+          <img id="modal-poster-img" alt="Movie Poster">
+        </div>
+        <div class="modal-info">
+          <h2 id="modal-title"></h2>
+          <p id="modal-description"></p>
+          <div class="modal-buttons">
+            <button class="play">▶ Watch Now</button>
+            <button class="download">⤓ Download</button>
+            <button class="list">+ My List</button>
+          </div>
+          <div class="download-options" style="display: none;">
+            <div class="quality-options">
+              <h3>Select Quality:</h3>
+              <div class="quality-buttons">
+                <button class="quality-btn" data-quality="4K">4K UHD</button>
+                <button class="quality-btn" data-quality="1080p">1080p Full HD</button>
+                <button class="quality-btn" data-quality="720p">720p HD</button>
+                <button class="quality-btn" data-quality="480p">480p</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Blocbustr. Built with ❤️ using TMDb API.</p>
+  </footer>
+
+  <script src="../app.js" type="module"></script>
+</body>
+</html>

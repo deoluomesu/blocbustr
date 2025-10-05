@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <link rel="stylesheet" href="../othercsspages/signUp.css">
+</head>
+
+<body>
+  <div class="container">
+    <form id="signupForm" action="">
+      <h3>Sign Up</h3>
+      <p id="errorMsg"></p>
+      <div class="form-group">
+        <input id="username" type="text" placeholder="Username" required />
+      </div>
+      <div class="form-group">
+        <input id="age" type="number" placeholder="Enter your age" required />
+      </div>
+      <div class="form-group">
+        <input id="email" type="email" placeholder="Enter your email" required />
+      </div>
+      <div class="form-group">
+        <input id="password" type="password" placeholder="Enter your password" required />
+      </div>
+      <div class="form-group">
+        <input id="confirmP" type="password" placeholder="Confirm your password" required />
+      </div>
+
+      <button class="submit" id="submit">Get Started</button>
+
+      <!-- Divider -->
+      <div class="divider">
+        <span>or</span>
+      </div>
+
+      <!-- Google Sign Up Button -->
+      <button type="button" id="google-btn" class="google-btn">
+        <img src="https://developers.google.com/identity/images/g-logo.png" alt="Google logo">
+        Sign up with Google
+      </button>
+
+      <div class="extra-text">
+        Already have an account? <a href="signIn.html">Sign In</a>
+      </div>
+    </form>
+  </div>
+  <script type="module" src="../scripts/signUp.js"></script>
+</body>
+
+</html>

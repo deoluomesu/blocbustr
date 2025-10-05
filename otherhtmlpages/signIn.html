@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../othercsspages/signIn.css">
+</head>
+<body>
+    <div class="container">
+  <form id="loginForm">
+    <h3>Sign In</h3>
+    <p class="errorMsg" id="errorMsg"></p>
+    <div class="form-group">
+      <input id="email" type="email" placeholder="Enter your email" required />
+    </div>
+    <div class="form-group">
+      <input id="password" type="password" placeholder="Enter your password" required />
+    </div>
+    <button class="submit" id="submit">Sign In</button>
+
+    <!-- Divider -->
+    <div class="divider" style="text-align: center; margin: 20px 0; color: #999;">or</div>
+
+    <!-- Google Sign In -->
+    <button type="button" id="google-btn" class="submit" 
+      style="background: #fff; color: #333; border: 1px solid #ddd;">
+      <img src="https://developers.google.com/identity/images/g-logo.png" 
+           alt="Google logo" style="width:18px; vertical-align:middle; margin-right:8px;">
+      Sign in with Google
+    </button>
+  </form>
+</div>
+</body>
+<script type="module" src="../scripts/signIn.js"></script>
+</html>
